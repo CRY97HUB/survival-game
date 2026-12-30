@@ -1,0 +1,1 @@
+{"name":"survival-game","private":true,"type":"module","scripts":{"build":"vite build"},"devDependencies":{"vite":"latest","typescript":"latest","three":"latest"}}
